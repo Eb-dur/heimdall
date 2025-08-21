@@ -7,7 +7,7 @@ import "core:strconv"
 import "core:image/png"
 import img "core:image"
 
-// TODO: Figure out resize parameters
+// TODO: Make resize not skew image
 
 TRANSLATION_TABLE := [?]u8 {
     ' ',
